@@ -1,0 +1,167 @@
+/* ============================================================
+   KYRO Ayakkabıcılık — sepet.css (Sepet sayfası)
+   ============================================================ */
+
+:root {
+  --bg: #0c0e0d;
+  --panel: #141716;
+  --panel2: #1b1f1d;
+  --ink: #f4f3ef;
+  --muted: #9e9e9e;
+  --muted2: #6b706d;
+  --line: #262a27;
+  --ak: #ffffff;
+  --tehlike: #e05252;
+  --radius: 14px;
+  --yon-kap: 1180px;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: "Sora", system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+main { flex: 1; }
+img { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+.kap { width: min(100% - 2.4rem, var(--yon-kap)); margin-inline: auto; }
+
+/* ---------- Header ---------- */
+.ustbar { position: sticky; top: 0; z-index: 50; background: rgba(12,14,13,.82); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+.ustbar .kap { display: flex; align-items: center; justify-content: space-between; gap: 1rem; height: 72px; }
+.logo { font-size: 1.4rem; font-weight: 700; letter-spacing: .22em; color: var(--ak); display: flex; align-items: baseline; }
+.logo span { font-size: .7em; color: var(--muted); margin-left: 1px; }
+.navigasyon { display: flex; gap: 2rem; }
+.navigasyon a { color: var(--muted); font-size: .92rem; letter-spacing: .04em; padding: .5rem .1rem; border-bottom: 2px solid transparent; transition: color .2s, border-color .2s; }
+.navigasyon a:hover, .navigasyon a.aktif { color: var(--ink); border-bottom-color: var(--ak); }
+.sepet-buton { position: relative; display: grid; place-items: center; width: 46px; height: 46px; border-radius: 12px; border: 1px solid var(--line); color: var(--muted); }
+.sepet-sayac { position: absolute; top: -7px; right: -7px; min-width: 20px; height: 20px; padding: 0 5px; place-items: center; background: var(--ak); color: #000; font-size: .72rem; font-weight: 700; border-radius: 99px; }
+.menu-buton { display: none; flex-direction: column; justify-content: center; gap: 5px; width: 46px; height: 46px; background: none; border: 1px solid var(--line); border-radius: 12px; align-items: center; cursor: pointer; }
+.menu-buton span { width: 20px; height: 2px; background: var(--ink); }
+
+/* ---------- Sayfa başlığı ---------- */
+.sayfa-baslik { padding: 3.5rem 0 2rem; border-bottom: 1px solid var(--line); }
+.etiket-kucuk { color: var(--muted2); font-size: .78rem; letter-spacing: .32em; text-transform: uppercase; margin-bottom: .8rem; }
+.sayfa-baslik h1 { font-size: clamp(2rem, 5vw, 3.2rem); font-weight: 300; letter-spacing: .01em; }
+
+/* ---------- Düzen ---------- */
+.bolum { padding: 2.5rem 0 4rem; }
+.sepet-duzen { display: grid; grid-template-columns: 1fr 360px; gap: 2rem; align-items: start; }
+
+/* ---------- Sepet listesi ---------- */
+.urunler-kap { display: flex; flex-direction: column; gap: 1rem; }
+.sepet-kart {
+  display: flex;
+  gap: 1rem;
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1rem;
+}
+.sepet-kart .kucuk-gorsel { width: 92px; height: 92px; border-radius: 10px; overflow: hidden; flex-shrink: 0; background: var(--panel2); }
+.sepet-kart .kucuk-gorsel img { width: 100%; height: 100%; object-fit: cover; }
+.sepet-kart .detay { flex: 1; display: flex; flex-direction: column; gap: .2rem; }
+.sepet-kart .ad { font-weight: 600; font-size: .98rem; }
+.sepet-kart .beden { color: var(--muted2); font-size: .82rem; }
+.sepet-kart .fiyat-birim { color: var(--muted); font-size: .82rem; }
+.sepet-kart .alt-satir { display: flex; align-items: center; justify-content: space-between; margin-top: auto; gap: 1rem; }
+.adet-kontrol { display: inline-flex; align-items: center; gap: .4rem; border: 1px solid var(--line); border-radius: 8px; }
+.adet-kontrol button { width: 34px; height: 34px; background: transparent; border: none; color: var(--ink); font-size: 1.1rem; cursor: pointer; }
+.adet-kontrol span { min-width: 24px; text-align: center; font-weight: 600; }
+.satir-toplam { font-weight: 700; color: var(--ak); }
+.sil-buton { background: none; border: none; color: var(--muted2); cursor: pointer; font-size: 1.1rem; padding: 4px; line-height: 1; transition: color .2s; }
+.sil-buton:hover { color: var(--tehlike); }
+
+.sepet-bos { text-align: center; padding: 3rem 1rem; color: var(--muted); display: flex; flex-direction: column; gap: 1.2rem; align-items: center; }
+.btn-birincil { display: inline-flex; align-items: center; gap: .5rem; background: var(--ak); color: #000; font-weight: 600; font-family: inherit; padding: .9rem 1.5rem; border-radius: 999px; font-size: .92rem; transition: transform .2s; }
+.btn-birincil:hover { transform: translateY(-2px); }
+
+/* ---------- Özet ---------- */
+.ozet {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 1.4rem;
+  position: sticky;
+  top: 92px;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+.ozet h2 { font-size: 1.2rem; font-weight: 600; letter-spacing: .02em; padding-bottom: 1rem; border-bottom: 1px solid var(--line); }
+.ozet-satir { display: flex; justify-content: space-between; color: var(--muted); font-size: .9rem; }
+.ozet-satir.toplam { color: var(--ink); font-weight: 700; font-size: 1.05rem; padding-top: .8rem; border-top: 1px solid var(--line); }
+.ozet-satir.toplam span:last-child { color: var(--ak); }
+.kargo-not { font-size: .8rem; color: #7fd08f; }
+.kargo-not.para { color: var(--muted2); }
+
+/* ---------- Form ---------- */
+.form-satir { display: flex; flex-direction: column; gap: .4rem; margin-bottom: .9rem; }
+.form-satir label { font-size: .82rem; color: var(--muted); }
+.form-satir input, .form-satir textarea {
+  background: var(--panel2);
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-family: inherit;
+  font-size: .9rem;
+  padding: .7rem .9rem;
+  border-radius: 10px;
+  outline: none;
+  resize: vertical;
+  transition: border-color .2s;
+}
+.form-satir input:focus, .form-satir textarea:focus { border-color: var(--muted2); }
+.form-satir.hata input, .form-satir.hata textarea { border-color: var(--tehlike); }
+.form-satir .hata-msj { color: var(--tehlike); font-size: .76rem; min-height: 1em; }
+
+.btn-wa {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: .6rem;
+  width: 100%;
+  padding: 1rem;
+  background: #25d366;
+  color: #07270f;
+  font-family: inherit;
+  font-weight: 700;
+  font-size: .95rem;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform .2s, filter .2s;
+}
+.btn-wa:hover { transform: translateY(-2px); filter: brightness(1.05); }
+.btn-temizle { background: none; border: none; color: var(--muted2); font-family: inherit; font-size: .82rem; cursor: pointer; padding: .3rem; transition: color .2s; }
+.btn-temizle:hover { color: var(--tehlike); }
+
+/* ---------- Altbar ---------- */
+.altbar { padding: 2.5rem 0; border-top: 1px solid var(--line); }
+.alt-icerik { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1rem; color: var(--muted); font-size: .85rem; }
+.alt-icerik .logo { font-size: 1.15rem; }
+
+/* ---------- Toast ---------- */
+.toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(20px); background: var(--ak); color: #000; padding: .85rem 1.4rem; border-radius: 12px; font-size: .9rem; font-weight: 600; opacity: 0; pointer-events: none; transition: opacity .25s, transform .25s; z-index: 200; max-width: 90vw; }
+.toast.goster { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ---------- Responsive ---------- */
+@media (max-width: 900px) {
+  .sepet-duzen { grid-template-columns: 1fr; }
+  .ozet { position: static; }
+  .navigasyon { position: fixed; inset: 72px 0 auto 0; flex-direction: column; gap: 0; background: var(--bg); border-bottom: 1px solid var(--line); padding: .5rem 1.4rem 1rem; transform: translateY(-120%); transition: transform .3s; }
+  .navigasyon.acik { transform: translateY(0); }
+  .navigasyon a { padding: 1rem 0; border-bottom: 1px solid var(--line); }
+  .menu-buton { display: flex; }
+}
+@media (max-width: 520px) {
+  .sepet-kart { flex-direction: column; }
+  .sepet-kart .kucuk-gorsel { width: 100%; height: 160px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } }

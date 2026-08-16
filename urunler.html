@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ürünler — KYRO Ayakkabıcılık</title>
+  <meta name="description" content="KYRO erkek, kadın, koşu ve günlük ayakkabı koleksiyonu.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/urunler.css">
+</head>
+<body>
+  <header class="ustbar" id="ustbar">
+    <div class="kap">
+      <a class="logo" href="index.html">KYRO<span>A</span></a>
+      <nav class="navigasyon" id="navigasyon">
+        <a href="index.html">Ana Sayfa</a>
+        <a href="urunler.html" class="aktif">Ürünler</a>
+        <a href="sepet.html">Sepet</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <a class="sepet-buton" href="sepet.html" aria-label="Sepet">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+          <path d="M6 7h12l-1.2 12H7.2L6 7z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/>
+        </svg>
+        <span class="sepet-sayac" id="sepet-sayac" style="display:none">0</span>
+      </a>
+      <button class="menu-buton" id="menu-buton" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="sayfa-baslik">
+      <div class="kap">
+        <p class="etiket-kucuk">KOLEKSİYON</p>
+        <h1>Ürünler</h1>
+        <p class="alt">Tüm modelleri keşfet, beğendiğin bedeni seç ve siparişini WhatsApp ile gönder.</p>
+      </div>
+    </section>
+
+    <section class="bolum">
+      <div class="kap araclar">
+        <div class="filtreler" id="filtreler"></div>
+        <div class="arama-kap">
+          <input type="search" id="arama" placeholder="Ürün ara…" autocomplete="off">
+          <label for="siralama">Sırala</label>
+          <select id="siralama">
+            <option value="onem">Öne çıkanlar</option>
+            <option value="fiyat-artan">Fiyat (artan)</option>
+            <option value="fiyat-azalan">Fiyat (azalan)</option>
+            <option value="yeni">En yeniler</option>
+          </select>
+        </div>
+      </div>
+      <div class="kap">
+        <p class="sonuc" id="sonuc"></p>
+        <div class="urun-grid" id="urun-grid"></div>
+        <div class="bos" id="bos" hidden>
+          <p>Sonuç bulunamadı.</p>
+          <button class="btn-ikincil" id="sifirla">Filtreleri temizle</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="altbar">
+    <div class="kap alt-icerik">
+      <span class="logo">KYRO<span>A</span></span>
+      <p>© 2026 KYRO Ayakkabıcılık · Tüm hakları saklıdır.</p>
+      <span class="whats"><a href="#" id="foot-wa">WhatsApp'dan yaz</a></span>
+    </div>
+  </footer>
+
+  <script src="js/veri.js"></script>
+  <script src="js/urunler.js"></script>
+</body>
+</html>

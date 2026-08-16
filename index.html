@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KYRO Ayakkabıcılık — Adımını kalıcı kıl.</title>
+  <meta name="description" content="KYRO Ayakkabıcılık: Erkek, kadın, koşu ve günlük ayakkabılar. Siparişini WhatsApp üzerinden kolayca ver.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/index.css">
+</head>
+<body>
+  <header class="ustbar" id="ustbar">
+    <div class="kap">
+      <a class="logo" href="index.html">KYRO<span>A</span></a>
+      <nav class="navigasyon" id="navigasyon">
+        <a href="index.html" class="aktif">Ana Sayfa</a>
+        <a href="urunler.html">Ürünler</a>
+        <a href="sepet.html">Sepet</a>
+        <a href="iletisim.html">İletişim</a>
+      </nav>
+      <a class="sepet-buton" href="sepet.html" aria-label="Sepet">
+        <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7">
+          <path d="M6 7h12l-1.2 12H7.2L6 7z"/><path d="M9 10V6a3 3 0 0 1 6 0v4"/>
+        </svg>
+        <span class="sepet-sayac" id="sepet-sayac" style="display:none">0</span>
+      </a>
+      <button class="menu-buton" id="menu-buton" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-bg"></div>
+      <div class="kap hero-icerik">
+        <p class="etiket-kucuk">KIŞ · İLKBAHAR · 2026</p>
+        <h1>Adımını<br><em>kalıcı</em> kıl.</h1>
+        <p class="hero-aciklama">KYRO ile her adımda şıklığı ve konforu bir arada yaşa. Sezonun yeni koleksiyonuna göz at.</p>
+        <div class="hero-butonlar">
+          <a class="btn-birincil" href="urunler.html">Koleksiyonu Keşfet
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn-ikincil" href="iletisim.html">Bize Ulaş</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEĞERLER -->
+    <section class="degerler">
+      <div class="kap deger-listesi">
+        <div class="deger">
+          <strong>%100 Orijinal</strong>
+          <span>Tüm ürünler garantili.</span>
+        </div>
+        <div class="deger">
+          <strong>3000 TL Üzeri Alışverişlerde Ürün Hediye edilecek</strong>
+          <span>Hediye ürün fırsatını kaçırma.</span>
+        </div>
+        <div class="deger">
+          <strong>WhatsApp ile Sipariş</strong>
+          <span>Hızlı ve kolay ödeme adımı.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ÖNE ÇIKAN ÜRÜNLER -->
+    <section class="bolum">
+      <div class="kap bolum-top">
+        <div>
+          <p class="etiket-kucuk">SEÇKİLER</p>
+          <h2>Öne çıkanlar</h2>
+        </div>
+        <a class="tumu-link" href="urunler.html">Tümünü gör →</a>
+      </div>
+      <div class="kap urun-grid" id="urun-grid"></div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="kap">
+        <h2>Senin bedenin hangisi?</h2>
+        <p>Koleksiyonda 40'tan fazla model var. Doğru bedeni bul, siparişini WhatsApp üzerinden bir tıkla gönder.</p>
+        <a class="btn-birincil" href="urunler.html">Ürünlere Göz At</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="altbar">
+    <div class="kap alt-icerik">
+      <span class="logo">KYRO<span>A</span></span>
+      <p id="foot-yil">© 2026 KYRO Ayakkabıcılık · Tüm hakları saklıdır.</p>
+      <span class="whats"><a href="#" id="foot-wa">WhatsApp'dan yaz</a></span>
+    </div>
+  </footer>
+
+  <script src="js/veri.js"></script>
+  <script src="js/index.js"></script>
+</body>
+</html>

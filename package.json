@@ -1,0 +1,12 @@
+{
+  "name": "kyro-ayakkabi",
+  "version": "1.0.0",
+  "private": true,
+  "description": "KYRO Ayakkabıcılık — WhatsApp siparişli statik e-ticaret sitesi",
+  "scripts": {
+    "start": "python -m http.server 8080",
+    "check": "node --check js/veri.js && node --check js/index.js && node --check js/urunler.js && node --check js/sepet.js && node --check js/iletisim.js",
+    "test-mantik": "cat js/veri.js tools/test_mantik.js > tools/_bundle.js && node tools/_bundle.js && rm -f tools/_bundle.js",
+    "test": "npm run check && python tools/dogrula.py && npm run test-mantik"
+  }
+}
